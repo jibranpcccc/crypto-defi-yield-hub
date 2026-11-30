@@ -4,10 +4,17 @@
     <title>Crypto DeFi &amp; Yield Farming Hub</title>
     <link>https://crypto-defi-yield-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 08:34:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:13:46 GMT</lastBuildDate>
     <atom:link href="https://crypto-defi-yield-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: r/curvefinance StableSwap Liquidity (Reddit)</title>
+      <link>https://www.reddit.com/r/curvefinance/</link>
+      <guid isPermaLink="false">https://crypto-defi-yield-hub.netlify.app/#reddit-curvefinance-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:13:46 GMT</pubDate>
+      <description>Newly verified community added to Crypto DeFi &amp; Yield Farming Hub: Optimized stablecoin exchange, Curve wars, veCRV governance, and deep liquidity pool architecture.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/makerdao Stablecoin Vaults (Reddit)</title>
       <link>https://www.reddit.com/r/makerdao/</link>
       <guid isPermaLink="false">https://crypto-defi-yield-hub.netlify.app/#reddit-makerdao-2026-11-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://crypto-defi-yield-hub.netlify.app/#crypto-defi-yield-hub-discord-20261101-1-2026-11-01</guid>
       <pubDate>Sun, 01 Nov 2026 09:06:37 GMT</pubDate>
       <description>Newly verified community added to Crypto DeFi &amp; Yield Farming Hub: The official Discord community for Vue.js, Nuxt, Vite, Pinia, and frontend ecosystem tools.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Next.js Developers Discord (Discord)</title>
-      <link>https://discord.gg/nextjs</link>
-      <guid isPermaLink="false">https://crypto-defi-yield-hub.netlify.app/#crypto-defi-yield-hub-discord-20261031-1-2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 06:52:35 GMT</pubDate>
-      <description>Newly verified community added to Crypto DeFi &amp; Yield Farming Hub: Official community Discord for Vercel Next.js developers, Server Components, and App Router architectures.</description>
     </item>
   </channel>
 </rss>

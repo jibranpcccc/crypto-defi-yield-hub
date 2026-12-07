@@ -4,10 +4,17 @@
     <title>Crypto DeFi &amp; Yield Farming Hub</title>
     <link>https://crypto-defi-yield-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 09:33:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:00:37 GMT</lastBuildDate>
     <atom:link href="https://crypto-defi-yield-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: r/optimism Superchain Liquidity (Reddit)</title>
+      <link>https://www.reddit.com/r/optimism/</link>
+      <guid isPermaLink="false">https://crypto-defi-yield-hub.netlify.app/#reddit-optimism-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:37 GMT</pubDate>
+      <description>Newly verified community added to Crypto DeFi &amp; Yield Farming Hub: Superchain horizontal scaling, retro funding, Velodrome liquidity pools, and OP stack modularity.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/arbitrum Optimistic Yields (Reddit)</title>
       <link>https://www.reddit.com/r/arbitrum/</link>
       <guid isPermaLink="false">https://crypto-defi-yield-hub.netlify.app/#reddit-arbitrum-2026-12-06</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://crypto-defi-yield-hub.netlify.app/#crypto-defi-yield-hub-github-20261104-1-2026-11-04</guid>
       <pubDate>Wed, 04 Nov 2026 06:00:44 GMT</pubDate>
       <description>Newly verified community added to Crypto DeFi &amp; Yield Farming Hub: Active community discussions and RFCs on Next.js architectures, streaming SSR, and edge rendering.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Rust Language GitHub Discussions (GitHub)</title>
-      <link>https://users.rust-lang.org</link>
-      <guid isPermaLink="false">https://crypto-defi-yield-hub.netlify.app/#crypto-defi-yield-hub-github-20261103-1-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 06:00:38 GMT</pubDate>
-      <description>Newly verified community added to Crypto DeFi &amp; Yield Farming Hub: Official GitHub Discussions board for the Rust programming language compiler, RFCs, and tools.</description>
     </item>
   </channel>
 </rss>

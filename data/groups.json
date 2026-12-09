@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-bitcoin",
+    "title": "r/Bitcoin Digital Gold Reserve",
+    "platform": "Reddit",
+    "category": "Hard Money",
+    "memberCount": "6,500,000+ members",
+    "description": "Global Bitcoin community exploring hard money, Proof-of-Work consensus, Lightning Network, and self-custody.",
+    "joinUrl": "https://www.reddit.com/r/Bitcoin/",
+    "tags": [
+      "bitcoin",
+      "sound-money",
+      "lightning",
+      "crypto"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "reddit-chainlink",
     "title": "r/Chainlink Oracle Data Feeds",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -1164,24 +1183,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "reddit-bitcoin",
-    "title": "r/Bitcoin Digital Gold Reserve",
-    "platform": "Reddit",
-    "category": "Hard Money",
-    "memberCount": "6,500,000+ members",
-    "description": "Global Bitcoin community exploring hard money, Proof-of-Work consensus, Lightning Network, and self-custody.",
-    "joinUrl": "https://www.reddit.com/r/Bitcoin/",
-    "tags": [
-      "bitcoin",
-      "sound-money",
-      "lightning",
-      "crypto"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-cryptomarkets",

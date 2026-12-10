@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-cryptomarkets",
+    "title": "r/CryptoMarkets Quant Analysis",
+    "platform": "Reddit",
+    "category": "Trading & Yields",
+    "memberCount": "1,600,000+ members",
+    "description": "Technical chart analysis, on-chain whale tracking, macroeconomic factors, and algorithmic crypto trading.",
+    "joinUrl": "https://www.reddit.com/r/CryptoMarkets/",
+    "tags": [
+      "cryptomarkets",
+      "trading",
+      "technical-analysis",
+      "whales"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "reddit-bitcoin",
     "title": "r/Bitcoin Digital Gold Reserve",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1183,24 +1202,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "reddit-cryptomarkets",
-    "title": "r/CryptoMarkets Quant Analysis",
-    "platform": "Reddit",
-    "category": "Trading & Yields",
-    "memberCount": "1,600,000+ members",
-    "description": "Technical chart analysis, on-chain whale tracking, macroeconomic factors, and algorithmic crypto trading.",
-    "joinUrl": "https://www.reddit.com/r/CryptoMarkets/",
-    "tags": [
-      "cryptomarkets",
-      "trading",
-      "technical-analysis",
-      "whales"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-ethtrader",

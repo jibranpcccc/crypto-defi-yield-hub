@@ -1,5 +1,24 @@
 [
   {
+    "id": "discord-ethereum",
+    "title": "Ethereum Official Discord",
+    "platform": "Discord",
+    "category": "Ethereum DeFi",
+    "memberCount": "240,000+ members",
+    "description": "Official Discord for Ethereum community, research, all-core-dev meetings, and validator operations.",
+    "joinUrl": "https://discord.gg/ethereum",
+    "tags": [
+      "ethereum",
+      "discord",
+      "developers",
+      "validators"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "reddit-ethtrader",
     "title": "r/ethtrader Staking & Yields",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1221,24 +1240,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "discord-ethereum",
-    "title": "Ethereum Official Discord",
-    "platform": "Discord",
-    "category": "Ethereum DeFi",
-    "memberCount": "240,000+ members",
-    "description": "Official Discord for Ethereum community, research, all-core-dev meetings, and validator operations.",
-    "joinUrl": "https://discord.gg/ethereum",
-    "tags": [
-      "ethereum",
-      "discord",
-      "developers",
-      "validators"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "discord-uniswap",
